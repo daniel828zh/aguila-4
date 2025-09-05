@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pollo Crusty - Venta de Pollo Frito</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;font-family:Inter,system-ui,sans-serif;background:#fafafa;color:#222;}
+    section{padding:40px 20px;}
+    h1,h2,h3,h4{margin:0 0 10px;}
+    img{max-width:100%;display:block;}
+    /* --- Sección 1: Comercial / Limpia --- */
+    .comercial{background:linear-gradient(180deg,#fff,#fff7ef);}
+    .comercial .hero{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 400px;gap:20px;align-items:center;}
+    .comercial .hero-card{background:#fff;padding:24px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,0.08);}
+    .comercial .price{font-weight:800;color:#e74c3c;font-size:26px;}
+    .btn{display:inline-block;padding:10px 18px;border-radius:12px;background:#e74c3c;color:#fff;text-decoration:none;font-weight:700;}
+    /* --- Sección 2: Oscura / Urbana --- */
+    .urbana{background:#0f1720;color:#fff;}
+    .urbana .grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 320px;gap:20px;}
+    .urbana .card{background:#0b1220;padding:18px;border-radius:14px;}
+    .urbana .cta{background:#ffb703;color:#111;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none;display:inline-block;margin-top:10px;}
+    /* --- Sección 3: Exótica / Única --- */
+    .exotica{background:#0b0f0d;color:#fff;}
+    .exotica .hero{max-width:1200px;margin:auto;background:linear-gradient(120deg,#ff7a59,#ffb86b 40%,#7b2ff7);padding:28px;border-radius:20px;display:flex;align-items:center;gap:20px;overflow:hidden;transform:skewY(-3deg);}
+    .exotica .hero > *{transform:skewY(3deg);}
+    .exotica .brand h1{font-size:32px;}
+    .exotica .price-badge{display:inline-block;background:#fff;color:#111;padding:8px 14px;border-radius:12px;font-weight:800;}
+    .exotica .rot{width:160px;height:140px;overflow:hidden;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.4);}
+    .exotica .rot img{width:100%;height:100%;object-fit:cover;}
+    .exotica .gallery{max-width:1100px;margin:20px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;}
+    .exotica .piece{background:rgba(255,255,255,0.05);padding:10px;border-radius:12px;position:relative;}
+    .exotica .piece img{width:100%;height:160px;object-fit:cover;border-radius:10px;}
+    .exotica .label{position:absolute;left:10px;top:10px;background:#111;color:#fff;padding:6px 10px;border-radius:8px;font-size:12px;}
+    footer{text-align:center;padding:20px;font-size:14px;color:#666;}
+  </style>
+</head>
+<body>
+
+  <!-- Sección 1: Comercial / Limpia -->
+  <section class="comercial">
+    <div class="hero">
+      <div class="hero-card">
+        <h2>Pollo Crusty</h2>
+        <p>La crocancia que te hace volver. Piezas de pollo frito empanizadas con receta casera.</p>
+        <div class="price">$18.000 COP</div>
+        <a href="#contacto" class="btn">Pedir ahora</a>
+      </div>
+      <div>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.u-dQhJ-tlNW1iD5MGY4FFAHaFj?r=0&cb=ucfimgc2&w=1200&h=900&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pollo crujiente">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 2: Oscura / Urbana -->
+  <section class="urbana">
+    <div class="grid">
+      <div class="card">
+        <h2>Krispy Block</h2>
+        <p>Combo Urbano: 3 piezas + papas + salsa especial.</p>
+        <a href="#contacto" class="cta">Ordenar por WhatsApp</a>
+      </div>
+      <div class="card">
+        <img src="https://preview.redd.it/crispy-fried-chicken-v0-ef0b1fh5ntxc1.jpeg?width=640&crop=smart&auto=webp&s=d7efd6407f3d2f3e6904b1269e42bbc47ee6bd26" alt="alitas urbanas">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 3: Exótica / Única -->
+  <section class="exotica">
+    <div class="hero">
+      <div class="brand">
+        <h1>Humo & Paprika</h1>
+        <p>Pollo frito con especias raras y salsas de autor.</p>
+        <span class="price-badge">$22.000</span>
+      </div>
+      <div class="rot"><img src="https://st2.depositphotos.com/1005891/5488/i/450/depositphotos_54882183-stock-photo-fried-chicken-on-square-black.jpg" alt="pollo exotico"></div>
+    </div>
+    <div class="gallery">
+      <div class="piece">
+        <div class="label">Top</div>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.u-dQhJ-tlNW1iD5MGY4FFAHaFj?r=0&cb=ucfimgc2&w=1200&h=900&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Orden Nómada</h3>
+        <p>6 piezas + 3 salsas exóticas.</p>
+      </div>
+      <div class="piece">
+        <div class="label">Nuevo</div>
+        <img src="https://preview.redd.it/crispy-fried-chicken-v0-ef0b1fh5ntxc1.jpeg?width=640&crop=smart&auto=webp&s=d7efd6407f3d2f3e6904b1269e42bbc47ee6bd26" alt="">
+        <h3>Alitas Tango</h3>
+        <p>Con reducción de tamarindo y chile.</p>
+      </div>
+      <div class="piece">
+        <div class="label">Familiar</div>
+        <img src="https://st2.depositphotos.com/1005891/5488/i/450/depositphotos_54882183-stock-photo-fried-chicken-on-square-black.jpg" alt="">
+        <h3>Pollo Humo</h3>
+        <p>Adobo especial y papas rústicas.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <p>📲 Haz tu pedido por WhatsApp: <strong>+57 300 000 0000</strong></p>
+    <p>Horario: Lun-Dom 11:00 - 22:00</p>
+  </footer>
+
+</body>
+</html>
